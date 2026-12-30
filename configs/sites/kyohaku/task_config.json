@@ -1,0 +1,13 @@
+{
+  "keyword": "si",
+  "target_count": 100,
+  "site_url": "https://knmdb.kyohaku.go.jp/eng/",
+  "site_label": "Kyohaku KNM",
+  "site_id": "kyohaku",
+  "allowed_hosts": [
+    "kyohaku.go.jp"
+  ],
+  "mode": "idp_batch",
+  "force_generic": false,
+  "item_selector": ""
+}

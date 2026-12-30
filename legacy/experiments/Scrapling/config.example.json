@@ -1,0 +1,18 @@
+{
+  "keyword": "temple",
+  "target_count": 50,
+  "images_per_item": 1,
+  "page_size": 50,
+  "sort": "relevance",
+  "output": "data/runs/temple",
+  "headless": true,
+  "timeout_seconds": 30,
+  "retry_budget": 3,
+  "http_concurrency": 2,
+  "delay_seconds": 0.25,
+  "cf_enabled": true,
+  "cf_url": "https://idp.bl.uk/collection/?term=temple&limit=50",
+  "cf_storage_state": "data/runs/temple/cf_storage.json",
+  "cf_refresh_margin_seconds": 180,
+  "cf_refresh_retries": 1
+}

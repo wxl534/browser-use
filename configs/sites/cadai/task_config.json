@@ -1,0 +1,11 @@
+{
+  "keyword": "si",
+  "target_count": 100,
+  "site_url": "https://tecang.cadal.edu.cn/",
+  "site_label": "CADAI CADAL通用特藏平台",
+  "site_id": "cadai",
+  "allowed_hosts": ["cadal.edu.cn"],
+  "mode": "idp_batch",
+  "force_generic": false,
+  "item_selector": ""
+}

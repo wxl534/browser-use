@@ -1,0 +1,15 @@
+{
+  "keyword": "china buddhist",
+  "target_count": 500,
+  "site_url": "https://www.loc.gov/photos/",
+  "site_label": "LOC Photos",
+  "site_id": "loc",
+  "allowed_hosts": [
+    "loc.gov",
+    "tile.loc.gov",
+    "cdn.loc.gov"
+  ],
+  "mode": "idp_batch",
+  "force_generic": false,
+  "item_selector": ""
+}

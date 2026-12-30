@@ -1,0 +1,19 @@
+[Unit]
+Description=Image collection download queue
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/image-crawler
+ExecStart=%h/image-crawler/.venv/bin/python -u task_queue.py work
+Restart=on-failure
+RestartSec=15
+KillMode=mixed
+TimeoutStopSec=1800
+UMask=0077
+Environment=PYTHONUTF8=1
+
+[Install]
+WantedBy=default.target
+

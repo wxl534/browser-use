@@ -1,0 +1,13 @@
+{
+  "site_url": "https://dsal.uchicago.edu/huntington/database.php",
+  "site_id": "huntington",
+  "keyword": "buddha",
+  "target_count": 10,
+  "allowed_hosts": [
+    "dsal.uchicago.edu",
+    "huntingtonarchive.org"
+  ],
+  "mode": "idp_batch",
+  "force_generic": false,
+  "item_selector": ""
+}
